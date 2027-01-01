@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luminia-lab.github.io/nothing-to-declare/sitemap.xml
